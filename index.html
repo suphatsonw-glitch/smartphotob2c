@@ -73,7 +73,7 @@ input[type=color] { width: 44px; height: 40px; border: 1.5px solid var(--bd); bo
 .seg { display: inline-flex; border: 1.5px solid var(--bd); border-radius: 10px; overflow: hidden; }
 .seg button { border: 0; background: #fff; padding: 7px 11px; cursor: pointer; font-weight: 700; }
 .seg button.on { background: var(--df2); color: #fff; }
-.toast { position: fixed; left: 50%; bottom: 22px; transform: translateX(-50%) translateY(30px); opacity: 0; background: #13261b; color: #fff; padding: 10px 16px; border-radius: 12px; z-index: 99; transition: .25s var(--ease); font-weight: 700; max-width: 90vw; }
+.toast { pointer-events: none; position: fixed; left: 50%; bottom: 22px; transform: translateX(-50%) translateY(30px); opacity: 0; background: #13261b; color: #fff; padding: 10px 16px; border-radius: 12px; z-index: 99; transition: .25s var(--ease); font-weight: 700; max-width: 90vw; }
 .toast.show { opacity: 1; transform: translateX(-50%); } .toast.err { background: var(--red); }
 .mo { position: fixed; inset: 0; z-index: 50; background: rgba(10,25,15,.55); display: flex; align-items: center; justify-content: center; padding: 12px; }
 .mo-box { background: #fff; border-radius: 16px; width: min(980px, 100%); max-height: 94vh; overflow: auto; padding: 16px; }
